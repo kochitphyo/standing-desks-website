@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Home</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- header start -->
+<div class="header">
+  <div class="container">
+	<div class="navbar">
+		<div class="logobar">
+			<h1 class="home-h1">Standing Desks Store</h1>
+		</div>
+		<nav>
+			<ul id="MenuItems">
+				<li><a href="HomePage.html">Home</a></li>
+				<li><a href="ProductPage.html">Products</a></li>
+				<li><a href="HealthBenefitsPage.html">HealthBenefits</a></li>
+				<li><a href="ContactUsPage.html">Contact</a></li>
+				<li><a href="AboutUsPage.html">About</a></li>
+			</ul>
+		</nav>
+		<a href="Basket.html"><img src="images/shopping-basket.jpg" alt="shopping cart" class="cart"></a>
+		<img src="images/menu.png" class="menu-icon" alt="menu image"
+		onclick="menutoggle()">
+	</div>
+  </div>
+</div>
+<!-- header end -->
+
+
+    <div class="about-us-container">
+		<h1 class="about-title">German components, Swiss steel, made in Michigan</h1>
+	<div class="container">
+	<div class="row">
+        <div class="aboutus">
+            <h3 class="about-title">We Stand Behind Our Amazing Desks. We sit behind them sometimes too. Our desks
+				 components are designed by expert furniture makers in Germany, where the craft
+				  of furniture making has been built into the culture for hundreds of years. Our steel is sourced
+				  in Switzerland because the Swiss make the highest tolerance steel. We sourced unequaled
+				  materials and built these desks by hand in Michigan - a place that defines manufacturing excellence.</h3>
+        </div>
+		
+        <div class="vd">
+        <video controls autoplay loop width="600">
+            <source src="Final-Intro-1080p2.webm">
+        </video>
+        </div>
+	    </div>
+		</div>
+	</div>
+
+	<hr>
+
+		
+		<div class="about-us-page">
+			<div class="container">
+				<div class="row">
+					<div class="col-2">
+						<h2>Dedicated Support Team</h2>
+						<h3>The Standing Desk team is committed to helping you create
+							 your ideal workspace. For decades we’ve built contract-grade
+							 furniture that is made to adapt to a user’s needs—and our
+							  experienced team is here to develop a plan that works for your
+							   workplace or your home office. We have a 30-day risk-free trial,
+							    and deliver orders fast typically within 3-4 days.</h3>
+					</div>
+					<div class="col-2">
+						<img src="images/photo1-for-aboutus.webp" alt="photo1 for aboutus">
+					</div>
+				</div>
+
+				<div class="row">
+					<div class="col-2">
+						<img src="images/photo2-for-aboutus.webp" alt="photo2 for aboutus">
+					</div>
+					<div class="col-2">
+						<h2>Contract- Grade Creators</h2>
+						<h3>Our desks are designed by expert furniture makers in Germany,
+						     where the craft of furniture making has been built into the
+							  culture for hundreds of years. We test our products to contract
+							   furniture grade standard BIFMA X5.5. That’s the furniture,
+							    industry’s leading standard for safety, durability, and structural
+								 integrity. </h3>
+					</div>
+				</div>
+
+				<div class="row">
+					<div class="col-2">
+						<h2>Materials Matter</h2>
+						<h3>Quality comes from using only the best materials. Even if it
+							 means scouring the globe. Our desk legs are forged from
+							 Swiss steel, the only steel in the world with the high tolerance
+							  for commercial use. We use German pneumatic
+							   components, known for their world class performance. We do
+							    what it takes to create the fastest and most reliable standing
+								 desks ever made.</h3>
+					</div>
+					<div class="col-2">
+						<img src="images/photo3-for-aboutus.webp" alt="photo3 for aboutus" >
+					</div>
+				</div>
+
+				<div class="row">
+					<div class="col-2">
+						<img src="images/photo4-for-aboutus.webp" alt="photo4 for aboutus" >
+					</div>
+					<div class="col-2">
+						<h2>We love what we do</h2>
+						<h3>High standards make for highly satisfying work. We go after
+							 quality in everything we do – from the products that we make,
+							  to our ordering process, to shipping and delivery.
+							
+							We like to think this passion shows.
+							
+							</h3>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- footer -->
+		<div class="footer">
+			<div class="container">
+				<div class="row">
+					<div class="footer-col-1">
+						<h3>Download Our App</h3>
+						<p>Download App for Android and IOS mobile phone.</p>
+						<div class="applogo">
+							<img src="images/playstore.png" alt="playstore image">
+							<img src="images/appstore.png" height="28" alt="appstore image">
+						</div>
+					</div>
+					<div class="footer-col-2">
+						<h1 class="foot-h1">Standing Desks Store</h1>
+						<p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Using Desks to the Many.</p>
+					</div>
+					<div class="footer-col-3">
+						<h3>Useful Links</h3>
+						<ul>
+							<li>Coupons</li>
+							<li>Blog Post</li>
+							<li>Return Policy</li>
+							<li>Join Affiliate</li>
+						</ul>
+					</div>
+					<div class="footer-col-4">
+						<h3>Follow us</h3>
+						<ul>
+							<li>Facebook</li>
+							<li>Twitter</li>
+							<li>Instagram</li>
+							<li>YouTube</li>
+						</ul>
+					</div>
+				</div>
+				<hr>
+				<p class="copyright">Copyright 2024 - Standing Desks Store</p>
+			</div>
+		</div>
+		<!-- js toggle for menu -->
+		<script>
+			var MenuItems = document.getElementById("MenuItems");
+
+			MenuItems.style.maxHeight = "0px";
+
+			function menutoggle(){
+				if(MenuItems.style.maxHeight == "0px")
+					{
+						MenuItems.style.maxHeight = "200px";
+					}
+				else 
+					{
+						MenuItems.style.maxHeight = "0px";
+					}
+				
+			}
+		</script>
+
+</body>
+</html>

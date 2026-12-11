@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Standing Desks Store</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- header start -->
+<div class="headrer">
+<div class="header">
+  <div class="container">
+	<div class="navbar">
+		<div class="logobar">
+			<h1 class="home-h1">Standing Desks Store</h1>
+		</div>
+		<nav>
+			<ul id="MenuItems">
+				<li><a href="HomePage.html">Home</a></li>
+				<li><a href="ProductPage.html">Products</a></li>
+				<li><a href="HealthBenefitsPage.html">HealthBenefits</a></li>
+				<li><a href="ContactUsPage.html">Contact</a></li>
+				<li><a href="AboutUsPage.html">About</a></li>
+			</ul>
+		</nav>
+		<a href="Basket.html"><img src="images/shopping-basket.jpg" alt="shopping cart" class="cart"></a>
+		<img src="images/menu.png" class="menu-icon" alt="menu image" 
+		onclick="menutoggle()">
+	</div>
+  </div>
+</div>
+</div>
+<!-- header end -->
+
+<!-- contact us -->
+<div class="account-page">
+    <div class="container">
+        <div class="row">
+            <div class="col-2">
+             <div class="contactaddress">
+				<h1>Contact Us</h1>
+				
+				<h3>Phone</h3>
+				<p>+44797577766</p>
+				
+				<h3>Email</h3>
+				<p>standingdesksstore@gmail.com</p>
+
+				<h3>Address</h3>
+				<p>Standing Desks LLP,<br>
+				No 4 Telford Court, Littlemad, <br>
+				Carnleigh, Surrey GU6 8ND, UK</p>
+             </div>
+			</div>
+            <div class="col-2">
+                <div class="userform-container">
+                    <div class="form-btn">
+                        <span onclick="login()">Login</span>
+                        <span onclick="register()">Register</span>
+						<hr id="Indicator">
+                    </div>
+                    <form id="Loginform">
+                        <input type="text" placeholder="Username">
+                        <input type="password" placeholder="Password">
+                        <button type="submit" class="btn">Login</button>
+                        <a href="">Forgot password</a>
+                    </form>
+
+                    <form id="Registrationform">
+                        <input type="text" placeholder="Username">
+                        <input type="email" placeholder="Email">
+                        <input type="password" placeholder="Password">
+                        <button type="submit" class="btn">Register</button>
+                     </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+		<!-- footer -->
+		<div class="footer">
+			<div class="container">
+				<div class="row">
+					<div class="footer-col-1">
+						<h3>Download Our App</h3>
+						<p>Download App for Android and IOS mobile phone.</p>
+						<div class="applogo">
+							<img src="images/playstore.png" alt="playstore image">
+							<img src="images/appstore.png" height="28" alt="appstore image">
+						</div>
+					</div>
+					<div class="footer-col-2">
+						<h1 class="foot-h1">Standing Desks Store</h1>
+						<p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Using Desks to the Many.</p>
+					</div>
+					<div class="footer-col-3">
+						<h3>Useful Links</h3>
+						<ul>
+							<li>Coupons</li>
+							<li>Blog Post</li>
+							<li>Return Policy</li>
+							<li>Join Affiliate</li>
+						</ul>
+					</div>
+					<div class="footer-col-4">
+						<h3>Follow us</h3>
+						<ul>
+							<li>Facebook</li>
+							<li>Twitter</li>
+							<li>Instagram</li>
+							<li>YouTube</li>
+						</ul>
+					</div>
+				</div>
+				<hr>
+				<p class="copyright">Copyright 2024 - Standing Desks Store</p>
+			</div>
+		</div>
+		<!-- js for toggle menu -->
+		<script>
+			var MenuItems = document.getElementById("MenuItems");
+
+			MenuItems.style.maxHeight = "0px";
+
+			function menutoggle(){
+				if(MenuItems.style.maxHeight == "0px")
+					{
+						MenuItems.style.maxHeight = "200px";
+					}
+				else 
+					{
+						MenuItems.style.maxHeight = "0px";
+					}
+				
+			}
+		</script>
+
+
+		<!-- js for toggle form -->
+
+<script>
+	var Loginform = document.getElementById("Loginform");
+	var Registrationform = document.getElementById("Registrationform");
+	var Indicator = document.getElementById("Indicator");
+
+		function register() {
+			Registrationform.style.transform = "translateX(0px)";
+			Loginform.style.transform = "translateX(0px)";
+			Indicator.style.transform = "translateX(66px)";
+
+
+		}
+		function login() {
+			Registrationform.style.transform = "translateX(300px)";
+			Loginform.style.transform = "translateX(300px)"
+			Indicator.style.transform = "translateX(-60px)";
+
+		}
+
+
+</script>
+
+
+
+</body>
+</html>
